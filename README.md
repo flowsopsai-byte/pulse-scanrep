@@ -58,7 +58,7 @@ One photo, two ways to read it.
 | | Training analyses | Body scans | Price |
 |---|---|---|---|
 | **Free** | 5 per month | 1 per account | €0, no card |
-| **Pro** (payments not open yet) | 60 per month | 10 per month | €9.99 / month |
+| **Pro** | 60 per month | 10 per month | €9.99 / month |
 
 ## Built with
 
