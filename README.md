@@ -14,17 +14,19 @@ Try it: **[scanrep.flowsopsai.com](https://scanrep.flowsopsai.com)**
 
 Your weekly program. It's the first page of the app, and it's free.
 
-- Pick a goal, your days and your exercises: weights, bodyweight or cardio.
+- Pick a goal, your days and your exercises. There are 121, sorted by muscle, with weights, bodyweight or cardio.
+- Not sure how one goes? A figure shows you the movement and lights up the muscles that work.
 - Set the sets, reps, weight and rest for each one.
 - At the gym, tick off your sets. The app shows what you lifted last time.
 - Afterwards, rate the session and leave a note if you want.
+- Every day there's a short training tip, with a link to the study behind it.
 
 With Pro, the coach reviews your week on Sunday evening, written and spoken. It compares it with the week before and tells you what to fix. It takes at least 3 sessions in the week.
 
 <table>
   <tr>
-    <td align="center" valign="top"><b>Your week</b><br><br><img src="screenshots/training.png" width="360" alt="Training screen with the week, today's session and the coach's review progress"></td>
-    <td align="center" valign="top"><b>Your session</b><br><br><img src="screenshots/session.png" width="360" alt="Session screen with sets, reps and weights to tick off"></td>
+    <td align="center" valign="top"><b>Your week</b><br><br><img src="screenshots/training.png" width="360" alt="Training screen with the week, today's session, the coach's review progress and the tip of the day"></td>
+    <td align="center" valign="top"><b>Your session</b><br><br><img src="screenshots/session.png" width="360" alt="Session screen with the exercise demo and the sets, reps and weights to tick off"></td>
   </tr>
 </table>
 
